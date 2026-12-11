@@ -1,30 +1,25 @@
-/*
- * Edit the project details in this array:
- * - title, description, and expandedDescription control the card text.
- * - Add photos to assets/images/ and set image to that relative path.
- * - Replace videoUrl with the project's YouTube link.
- */
+// PROJECT DETAILS: edit the values below; keep the field names and commas.
 const projects = [
   {
-    title: "Project 1",
-    description: "[Write a short description for Project 1]",
-    expandedDescription: "[Write more about Project 1 here]",
-    image: "",
-    videoUrl: "https://www.youtube.com/"
+    title: "Logic Gates", // Replace with the title you want displayed.
+    description: "Constructing NOT, AND, OR gates using transistors.", // Replace with the short card description.
+    expandedDescription: "Our team built a series of logic gates and explained how each of them functions.", // Replace with the details shown by Learn More.
+    image: "assets/images/project-1.png", // Replace with this project's image path if needed.
+    videoUrl: "https://youtu.be/rimhCHngNF4?si=XqBc9IAxScGzlVjQ" // Replace with this project's YouTube link.
   },
   {
-    title: "Project 2",
-    description: "[Write a short description for Project 2]",
-    expandedDescription: "[Write more about Project 2 here]",
-    image: "",
-    videoUrl: "https://www.youtube.com/"
+    title: "Hour of AI", // Replace with the title you want displayed.
+    description: "Explaining the basics of AI and coding to students.", // Replace with the short card description.
+    expandedDescription: "We visited School No. 319 in Garadagh and explained coding in Bug Arena to 5th graders.", // Replace with the details shown by Learn More.
+    image: "assets/images/project-2.png", // Replace with this project's image path if needed.
+    videoUrl: "https://youtu.be/_wblpBp5MzE?si=Gz9iFwBUq-kn3HPf" // Replace with this project's YouTube link.
   },
   {
-    title: "Project 3",
-    description: "[Write a short description for Project 3]",
-    expandedDescription: "[Write more about Project 3 here]",
-    image: "",
-    videoUrl: "https://www.youtube.com/"
+    title: "Robotics", // Replace with the title you want displayed.
+    description: "Building and programming robots for various tasks.", // Replace with the short card description.
+    expandedDescription: "Our team programmed a robot that used sensors to detect black lines and follow them.", // Replace with the details shown by Learn More.
+    image: "assets/images/project-3.png", // Replace with this project's image path if needed.
+    videoUrl: "https://youtu.be/8wa3gMsYO1s?si=lz0A9vVV-_fIbUHv" // Replace with this project's YouTube link.
   }
 ];
 
