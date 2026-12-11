@@ -1654,23 +1654,32 @@ h1 {
     padding-bottom: 22px;
   }
 
+  .projects-heading > div:first-child {
+    min-width: 0;
+    flex: 1;
+  }
+
   .projects-heading .eyebrow {
     margin-bottom: 16px;
   }
 
+  .projects-title {
+    width: auto;
+  }
+
   .projects-compass {
-    width: 82px;
-    height: 82px;
+    width: 72px;
+    height: 72px;
     margin-top: 5px;
   }
 
   .projects-compass-star {
-    font-size: 23px;
+    font-size: 20px;
   }
 
   .projects-compass-label {
-    bottom: 17px;
-    font-size: 6px;
+    bottom: 14px;
+    font-size: 5px;
   }
 
   .project-grid {
