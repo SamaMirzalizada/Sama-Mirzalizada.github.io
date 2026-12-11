@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <rect width="360" height="260" rx="24" fill="#fde7df"/>
+  <rect x="77" y="70" width="206" height="132" rx="20" fill="#fffefa" stroke="#914c44" stroke-width="4"/>
+  <rect x="101" y="94" width="54" height="50" rx="10" fill="#f3d171"/>
+  <path d="M175 103h78M175 123h62M101 163h152" stroke="#914c44" stroke-linecap="round" stroke-width="8"/>
+  <path d="m116 119 11 11 19-24" fill="none" stroke="#470070" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <circle cx="274" cy="57" r="20" fill="#edaaa2"/>
+  <text x="180" y="244" fill="#20211f" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">UNIVERSITY PROJECTS</text>
+</svg>

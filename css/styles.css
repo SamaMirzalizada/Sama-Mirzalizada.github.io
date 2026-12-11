@@ -635,7 +635,7 @@ h1 {
   }
 
   .site-nav {
-    gap: 21px;
+    gap: clamp(10px, 2vw, 16px);
   }
 
   .header-note {
@@ -722,7 +722,8 @@ h1 {
     order: 1;
     width: 100%;
     justify-content: center;
-    gap: clamp(36px, 13vw, 68px);
+    flex-wrap: wrap;
+    gap: clamp(12px, 4vw, 22px);
     margin-top: 10px;
     border-top: 1px solid rgb(32 33 31 / 7%);
   }
@@ -1929,5 +1930,618 @@ h1 {
   .about-card,
   .project-card {
     animation: none !important;
+  }
+}
+
+.memory-page {
+  position: relative;
+  isolation: isolate;
+  padding-top: 62px;
+  padding-bottom: 90px;
+}
+
+.memory-page::before {
+  position: absolute;
+  z-index: -1;
+  top: 220px;
+  right: 0;
+  width: 340px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgb(167 222 212 / 38%), rgb(243 209 113 / 12%) 48%, transparent 72%);
+  content: "";
+  pointer-events: none;
+}
+
+.memory-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  margin-bottom: 26px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--line);
+  animation: rise-in 700ms both;
+}
+
+.memory-heading .eyebrow {
+  margin-bottom: 18px;
+}
+
+.memory-title {
+  width: auto;
+  font-size: clamp(42px, 6vw, 68px);
+}
+
+.memory-title .title-spark {
+  top: -14px;
+  right: -34px;
+}
+
+.memory-intro {
+  margin: 19px 0 0;
+  color: #565258;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.memory-heading-art {
+  position: relative;
+  display: grid;
+  width: 122px;
+  height: 122px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid rgb(71 0 112 / 24%);
+  border-radius: 47% 53% 54% 46%;
+  background: rgb(243 209 113 / 35%);
+  transform: rotate(7deg);
+}
+
+.memory-heading-orbit {
+  position: absolute;
+  inset: 9px;
+  border: 1px dashed rgb(71 0 112 / 34%);
+  border-radius: inherit;
+}
+
+.memory-heading-star {
+  color: var(--accent-strong);
+  font-size: 34px;
+  animation: slow-spin 16s linear infinite;
+}
+
+.memory-heading-dot {
+  position: absolute;
+  top: 17px;
+  right: 22px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--white);
+  border-radius: 50%;
+  background: var(--coral);
+}
+
+.memory-game {
+  position: relative;
+}
+
+.memory-toolbar {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+  padding: 15px 18px;
+  border: 1px solid rgb(71 0 112 / 9%);
+  border-radius: 17px;
+  background: var(--white);
+  box-shadow: 0 10px 24px rgb(50 47 37 / 4%);
+}
+
+.memory-stat {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.memory-stat-label {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.memory-stat strong {
+  display: grid;
+  min-width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 11px;
+  background: rgb(203 137 204 / 20%);
+  color: var(--accent-strong);
+  font-family: var(--font-display);
+  font-size: 15px;
+}
+
+.memory-progress {
+  min-width: 0;
+}
+
+.memory-progress-copy {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 7px;
+  color: var(--muted);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.memory-progress-copy span:last-child {
+  color: var(--ink);
+}
+
+.memory-progress-track {
+  overflow: hidden;
+  height: 9px;
+  border-radius: 999px;
+  background: rgb(203 137 204 / 18%);
+}
+
+.memory-progress-track span {
+  display: block;
+  width: 0;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent), var(--mint));
+  transition: width 300ms ease;
+}
+
+.memory-restart {
+  min-height: 42px;
+  gap: 8px;
+  padding-inline: 15px;
+  cursor: pointer;
+}
+
+.memory-restart > span {
+  font-size: 16px;
+  line-height: 1;
+}
+
+.memory-message,
+.memory-finish {
+  min-height: 24px;
+  margin: 19px 2px 14px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.memory-finish:not([hidden]) {
+  padding: 12px 15px;
+  border: 1px solid rgb(47 109 99 / 18%);
+  border-radius: 12px;
+  background: rgb(167 222 212 / 25%);
+  color: var(--mint-ink);
+  font-weight: 700;
+}
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.memory-card {
+  min-width: 0;
+  aspect-ratio: 1.15;
+  padding: 0;
+  border: 0;
+  border-radius: 17px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+  perspective: 900px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.memory-card:focus-visible,
+.memory-restart:focus-visible {
+  outline: 3px solid var(--accent-strong);
+  outline-offset: 4px;
+}
+
+.memory-card-inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 155px;
+  border-radius: inherit;
+  transform-style: preserve-3d;
+  transition: transform 480ms cubic-bezier(.2, .8, .2, 1);
+}
+
+.memory-card.is-revealed .memory-card-inner,
+.memory-card.is-matched .memory-card-inner {
+  transform: rotateY(180deg);
+}
+
+.memory-card-face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  overflow: hidden;
+  place-items: center;
+  border: 1px solid rgb(71 0 112 / 12%);
+  border-radius: inherit;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.memory-card-face-back {
+  background:
+    radial-gradient(circle at 20% 22%, rgb(255 254 250 / 28%) 0 2px, transparent 3px),
+    radial-gradient(circle at 80% 75%, rgb(255 254 250 / 22%) 0 2px, transparent 3px),
+    linear-gradient(145deg, #dca7dc, #b978c1);
+  background-size: 30px 30px, 34px 34px, auto;
+  color: var(--accent-strong);
+  font-size: 38px;
+}
+
+.memory-card-face-back::before {
+  position: absolute;
+  width: 72px;
+  height: 72px;
+  border: 1px dashed rgb(71 0 112 / 34%);
+  border-radius: 50%;
+  content: "";
+}
+
+.memory-card-face-back::after {
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgb(255 254 250 / 48%);
+  border-radius: 12px;
+  content: "";
+}
+
+.memory-card-face-front {
+  transform: rotateY(180deg);
+  background: var(--white);
+}
+
+.memory-card-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.memory-card.is-matched .memory-card-face-front {
+  box-shadow: inset 0 0 0 3px var(--mint);
+}
+
+.memory-card[aria-disabled="true"] {
+  cursor: default;
+}
+
+@media (hover: hover) {
+  .memory-card:not(.is-revealed):not(.is-matched):hover .memory-card-inner {
+    transform: translateY(-3px);
+  }
+}
+
+@media (max-width: 820px) {
+  .memory-page {
+    padding-top: 52px;
+    padding-bottom: 72px;
+  }
+
+  .memory-heading-art {
+    width: 104px;
+    height: 104px;
+  }
+
+  .memory-toolbar {
+    gap: 14px;
+  }
+
+  .memory-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
+
+@media (max-width: 620px) {
+  .memory-page {
+    padding-top: 42px;
+    padding-bottom: 62px;
+  }
+
+  .memory-heading {
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 21px;
+    padding-bottom: 22px;
+  }
+
+  .memory-heading .eyebrow {
+    margin-bottom: 15px;
+  }
+
+  .memory-title {
+    font-size: clamp(38px, 9.5vw, 54px);
+  }
+
+  .memory-title .title-spark {
+    right: -19px;
+    font-size: 20px;
+  }
+
+  .memory-intro {
+    margin-top: 15px;
+    font-size: 13px;
+  }
+
+  .memory-heading-art {
+    width: 72px;
+    height: 72px;
+    margin-top: 4px;
+  }
+
+  .memory-heading-star {
+    font-size: 22px;
+  }
+
+  .memory-heading-dot {
+    top: 10px;
+    right: 12px;
+    width: 8px;
+    height: 8px;
+  }
+
+  .memory-toolbar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  .memory-progress {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .memory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .memory-card-inner {
+    min-height: 135px;
+  }
+}
+
+@media (max-width: 370px) {
+  .memory-page::before {
+    width: 220px;
+  }
+
+  .memory-title {
+    font-size: 38px;
+  }
+
+  .memory-grid {
+    gap: 8px;
+  }
+
+  .memory-card-inner {
+    min-height: 118px;
+  }
+}
+
+.memory-reveal {
+  width: min(520px, calc(100% - 32px));
+  max-width: calc(100% - 32px);
+  max-height: calc(100% - 32px);
+  margin: auto;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+}
+
+.memory-reveal[open] {
+  animation: memory-reveal-enter 380ms cubic-bezier(.2, .8, .2, 1) both;
+}
+
+.memory-reveal.is-closing {
+  animation: memory-reveal-exit 320ms ease both;
+}
+
+.memory-reveal::backdrop {
+  background: rgb(32 33 31 / 64%);
+  backdrop-filter: blur(7px);
+  animation: memory-backdrop-enter 260ms ease both;
+}
+
+.memory-reveal.is-closing::backdrop {
+  animation: memory-backdrop-exit 320ms ease both;
+}
+
+.memory-reveal-card {
+  position: relative;
+  overflow: hidden;
+  padding: 36px 36px 32px;
+  border: 1px solid rgb(71 0 112 / 14%);
+  border-radius: 27px;
+  background:
+    radial-gradient(circle at 100% 0, rgb(243 209 113 / 28%), transparent 34%),
+    radial-gradient(circle at 0 100%, rgb(167 222 212 / 30%), transparent 38%),
+    var(--white);
+  box-shadow: 0 28px 90px rgb(15 12 20 / 30%);
+  text-align: center;
+}
+
+.memory-reveal-card::before {
+  position: absolute;
+  top: -96px;
+  right: -72px;
+  width: 190px;
+  height: 190px;
+  border: 1px dashed rgb(71 0 112 / 18%);
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.memory-reveal-close {
+  position: absolute;
+  z-index: 1;
+  top: 12px;
+  right: 12px;
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--white);
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 23px;
+  line-height: 1;
+  transition: transform 180ms ease, background 180ms ease;
+}
+
+.memory-reveal-close:hover {
+  transform: rotate(90deg);
+  background: rgb(203 137 204 / 20%);
+}
+
+.memory-reveal-close:focus-visible {
+  outline: 3px solid var(--accent-strong);
+  outline-offset: 3px;
+}
+
+.memory-reveal-card .eyebrow {
+  justify-content: center;
+  margin: 8px 0 17px;
+}
+
+.memory-reveal-picture {
+  width: min(280px, 100%);
+  aspect-ratio: 4 / 3;
+  margin: 0 auto 18px;
+  overflow: hidden;
+  border: 5px solid var(--white);
+  border-radius: 19px;
+  background: rgb(203 137 204 / 18%);
+  box-shadow: 0 14px 34px rgb(50 47 37 / 13%);
+}
+
+.memory-reveal-picture img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.memory-reveal-category {
+  margin: 8px 0 0;
+  color: var(--mint-ink);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.memory-reveal-title {
+  position: relative;
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(27px, 5vw, 36px);
+  font-weight: 600;
+  letter-spacing: -0.055em;
+}
+
+.memory-reveal-message {
+  max-width: 390px;
+  margin: 8px auto 0;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(23px, 4vw, 29px);
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: pre-line;
+}
+
+.memory-reveal-caption {
+  margin: 13px 0 0;
+  color: #706b70;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@keyframes memory-reveal-enter {
+  from {
+    opacity: 0;
+    transform: scale(0.88) translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes memory-reveal-exit {
+  to {
+    opacity: 0;
+    transform: scale(0.96) translateY(5px);
+  }
+}
+
+@keyframes memory-backdrop-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes memory-backdrop-exit {
+  to {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 620px) {
+  .memory-reveal-card {
+    padding: 38px 22px 25px;
+    border-radius: 22px;
+  }
+
+  .memory-reveal-picture {
+    width: min(230px, 100%);
+  }
+
+  .memory-reveal-message {
+    font-size: clamp(22px, 6vw, 25px);
+  }
+
+  .memory-reveal-caption {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .memory-reveal[open],
+  .memory-reveal.is-closing,
+  .memory-reveal::backdrop,
+  .memory-reveal.is-closing::backdrop {
+    animation-duration: 0.01ms !important;
+    backdrop-filter: none;
   }
 }

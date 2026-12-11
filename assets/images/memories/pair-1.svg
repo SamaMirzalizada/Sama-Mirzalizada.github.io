@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <rect width="360" height="260" rx="24" fill="#fff3c8"/>
+  <circle cx="286" cy="58" r="30" fill="#f3d171"/>
+  <path d="M75 111 180 58l105 53v12H75z" fill="#806113"/>
+  <path d="M93 123h174v88H93z" fill="#fffefa"/>
+  <path d="M113 145h20v48h-20zm45 0h20v48h-20zm45 0h20v48h-20zm45 0h20v48h-20z" fill="#cb89cc"/>
+  <path d="M70 215h220" stroke="#806113" stroke-linecap="round" stroke-width="8"/>
+  <text x="180" y="244" fill="#20211f" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">UNIVERSITY LIFE</text>
+</svg>

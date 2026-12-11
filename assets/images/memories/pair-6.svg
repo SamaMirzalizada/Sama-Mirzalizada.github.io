@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <rect width="360" height="260" rx="24" fill="#e3eef8"/>
+  <circle cx="259" cy="76" r="30" fill="#f3d171"/>
+  <path d="M78 198h205" stroke="#470070" stroke-linecap="round" stroke-width="7"/>
+  <path d="M104 177v-35h37v35m25 0v-62h37v62m25 0V94h37v83" fill="#a7ded4" stroke="#2f6d63" stroke-linejoin="round" stroke-width="5"/>
+  <path d="m115 121 51-38 36 14 51-47" fill="none" stroke="#914c44" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <path d="m238 50 17-3-2 18" fill="none" stroke="#914c44" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <text x="180" y="244" fill="#20211f" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">FUTURE GOALS</text>
+</svg>

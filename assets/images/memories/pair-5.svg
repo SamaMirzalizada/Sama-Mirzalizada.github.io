@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <rect width="360" height="260" rx="24" fill="#eee5f7"/>
+  <rect x="91" y="48" width="178" height="155" rx="20" fill="#fffefa" stroke="#806113" stroke-width="4" transform="rotate(-5 180 126)"/>
+  <circle cx="151" cy="103" r="23" fill="#f3d171"/>
+  <path d="m111 177 40-45 27 27 25-32 48 53z" fill="#a7ded4"/>
+  <path d="m207 128 15 14 15-14" fill="none" stroke="#470070" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+  <circle cx="280" cy="54" r="15" fill="#edaaa2"/>
+  <text x="180" y="244" fill="#20211f" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">PERSONAL MEMORIES</text>
+</svg>

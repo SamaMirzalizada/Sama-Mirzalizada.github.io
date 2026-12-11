@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260">
+  <rect width="360" height="260" rx="24" fill="#e9ddf4"/>
+  <rect x="111" y="62" width="138" height="130" rx="24" fill="#470070"/>
+  <rect x="135" y="86" width="90" height="82" rx="14" fill="#fffefa"/>
+  <path d="M155 128h21l12-20 18 39" fill="none" stroke="#2f6d63" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"/>
+  <path d="M180 36v26m0 130v28M87 128h24m138 0h24M104 52l18 18m116 116 18 18m0-152-18 18M122 186l-18 18" stroke="#806113" stroke-linecap="round" stroke-width="7"/>
+  <circle cx="180" cy="128" r="7" fill="#edaaa2"/>
+  <text x="180" y="244" fill="#20211f" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">TECHNOLOGY</text>
+</svg>
