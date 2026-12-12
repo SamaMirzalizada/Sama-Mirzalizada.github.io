@@ -59,16 +59,12 @@ Open `index.html` in a web browser. For local testing, keep the files and folder
 ## Links
 
 - **GitHub repository:** [Sama-Mirzalizada.github.io](https://github.com/SamaMirzalizada/Sama-Mirzalizada.github.io)
-- **Live website:** [Add the GitHub Pages URL here]
+- **Live website:** https://samamirzalizada.github.io/Sama-Mirzalizada.github.io/
 
 ## Author
 
-<<<<<<< HEAD
-Sama Mirzalizada
-=======
 **Name:** Sama Mirzalizada
 
 ## Live Website
 
 https://samamirzalizada.github.io/Sama-Mirzalizada.github.io/
->>>>>>> f4462ece1e6a68e91696c6c6a23f4acd73dfbf85
