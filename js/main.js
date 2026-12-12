@@ -34,3 +34,7 @@ window.addEventListener("resize", () => {
     setMenuOpen(false);
   }
 });
+
+document.querySelectorAll("[data-current-year]").forEach((yearElement) => {
+  yearElement.textContent = String(new Date().getFullYear());
+});
