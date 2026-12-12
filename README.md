@@ -1,24 +1,24 @@
 # Personal Portfolio Website
 
-## About the Project
+A personal portfolio website created for my SITE 1101 individual project.
 
-This is my personal portfolio website, created for my SITE 1101 individual project.
-
-## Website Pages
+## Pages
 
 - **Home** - Introduction and profile.
 - **About Me** - Information about me.
-- **Projects** - My three academic projects.
-- **Mini Game** - An interactive memory matching game called “Facts About Me”.
+- **Projects** - Three academic projects.
+- **Mini Game** - “Facts About Me”, an interactive memory matching game.
 
 ## Features
 
-- Navigation bar connecting the website pages.
-- Interactive memory matching game with matching cards.
-- Personal fact pop-ups when a matching pair is found.
-- Animations and responsive design for desktop and mobile screens.
+- Responsive navigation with a mobile menu.
+- Profile, About Me, and project pages.
+- Three academic project cards with expandable details and video links.
+- Memory matching cards with animated personal-fact pop-ups.
+- Responsive layouts and subtle animations.
+- Repository links in the navigation and footer.
 
-## Technologies Used
+## Technologies
 
 - HTML
 - CSS
@@ -28,28 +28,39 @@ This is my personal portfolio website, created for my SITE 1101 individual proje
 
 ```text
 .
-├── index.html              # Home page
-├── about.html              # About Me page
-├── projects.html           # Projects page
-├── mini-game.html          # Facts About Me memory game
+├── index.html
+├── about.html
+├── projects.html
+├── mini-game.html
+├── README.md
+├── assets/
+│   ├── icons/
+│   │   └── github.svg
+│   └── images/
+│       ├── profile-photo.jpeg
+│       ├── project-1.png
+│       ├── project-2.png
+│       ├── project-3.png
+│       └── memories/
 ├── css/
-│   └── styles.css          # Shared website styling
-├── js/
-│   ├── main.js             # Main website interactions
-│   └── memory-game.js      # Memory game and personal facts
-└── assets/
-    └── images/             # Profile, project, and game images
-        └── memories/
+│   ├── styles.css
+│   ├── pages.css
+│   └── memory-game.css
+└── js/
+    ├── main.js
+    ├── projects.js
+    └── memory-game.js
 ```
 
-## How to Run
+## Run Locally
 
-Open `index.html` in a web browser to view the website locally.
+Open `index.html` in a web browser. For local testing, keep the files and folders in this structure so the styles, scripts, and images load correctly.
+
+## Links
+
+- **GitHub repository:** [Sama-Mirzalizada.github.io](https://github.com/SamaMirzalizada/Sama-Mirzalizada.github.io)
+- **Live website:** [Add the GitHub Pages URL here]
 
 ## Author
 
-**Name:** [Your Name]
-
-## Live Website
-
-[Add your GitHub Pages website link here]
+Sama Mirzalizada

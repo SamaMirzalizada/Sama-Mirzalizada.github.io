@@ -10,6 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/main.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -19,11 +21,19 @@
         <span>Sama Mirzalizada<span class="wordmark-period">.</span></span>
       </a>
 
-      <nav class="site-nav" aria-label="Main navigation">
+      <button class="menu-toggle" data-menu-toggle type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation menu">
+        <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
         <a class="nav-link" href="index.html">Home</a>
         <a class="nav-link is-active" href="about.html" aria-current="page">About</a>
         <a class="nav-link" href="projects.html">Projects</a>
         <a class="nav-link" href="mini-game.html">Mini Game</a>
+        <a class="nav-link nav-repository-link" href="https://github.com/SamaMirzalizada/Sama-Mirzalizada.github.io" target="_blank" rel="noopener noreferrer" aria-label="Open the Personal Portfolio repository on GitHub in a new tab">
+          <img class="github-mark" src="assets/icons/github.svg" alt="" width="16" height="16">
+          <span>GitHub</span>
+        </a>
       </nav>
 
       <a class="header-note" href="https://github.com/SamaMirzalizada" target="_blank" rel="noopener noreferrer">
@@ -136,7 +146,11 @@
   <footer class="site-footer">
     <div class="footer-inner page-shell">
       <p>© 2026 Sama Mirzalizada <span class="footer-dot" aria-hidden="true">•</span> Made with curiosity.</p>
-      <a href="https://github.com/SamaMirzalizada" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+      <a class="footer-repo-link" href="https://github.com/SamaMirzalizada/Sama-Mirzalizada.github.io" target="_blank" rel="noopener noreferrer" aria-label="Open the Personal Portfolio repository on GitHub in a new tab">
+        <img class="github-mark" src="assets/icons/github.svg" alt="" width="15" height="15">
+        <span>GitHub repository</span>
+        <span aria-hidden="true">↗</span>
+      </a>
     </div>
   </footer>
 </body>
