@@ -48,8 +48,8 @@ Open `index.html` in a web browser to view the website locally.
 
 ## Author
 
-**Name:** [Your Name]
+**Name:** Sama Mirzalizada
 
 ## Live Website
 
-[Add your GitHub Pages website link here]
+https://samamirzalizada.github.io/Sama-Mirzalizada.github.io/
